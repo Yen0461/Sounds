@@ -1,4 +1,6 @@
 This features three different types of music: Ambient, Melodic, and Background<br>
+<br>
 Some songs are made for games, including theme songs and background music.<br>
-Games:<br>
+<br>
+Music for games:<br>
 -Ghosted
