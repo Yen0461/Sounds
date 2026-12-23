@@ -14,6 +14,9 @@ Music for games:<br>
 >Grounds of Goats
 <br>
 
+Note blocks music (Minecraft):<br>
+>Champion
+
 Music In Order:
 >Sky of Leaves<br>
 >Driftwood<br>
@@ -45,4 +48,5 @@ Music In Order:
 >Quantum<br>
 >Under the Underworld<br>
 >The Catacombs<br>
->Grounds of Goats
+>Grounds of Goats<br>
+>Champion
