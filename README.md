@@ -13,7 +13,8 @@ Music for games:<br>
 >The Catacombs<br>
 >Grounds of Goats<br>
 >Blazing Sands<br>
->Icicle Wastes
+>Icicle Wastes<br>
+>White Palace
 <br>
 
 Note blocks music (Minecraft):<br>
@@ -55,4 +56,5 @@ Music In Order:
 >Champion<br>
 >Into the Breach<br>
 >Blazing Sands<br>
->Icicle Wastes
+>Icicle Wastes<br>
+>White Palace
