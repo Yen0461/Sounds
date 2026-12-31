@@ -12,7 +12,8 @@ Music for games:<br>
 >Under the Underworld<br>
 >The Catacombs<br>
 >Grounds of Goats<br>
->Blazing Sands
+>Blazing Sands<br>
+>Icicle Wastes
 <br>
 
 Note blocks music (Minecraft):<br>
@@ -53,4 +54,5 @@ Music In Order:
 >Grounds of Goats<br>
 >Champion<br>
 >Into the Breach<br>
->Blazing Sands
+>Blazing Sands<br>
+>Icicle Wastes
