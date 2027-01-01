@@ -16,7 +16,8 @@ Music for games:<br>
 >Icicle Wastes<br>
 >White Palace<br>
 >Black Palace<br>
->Nation Divided
+>Nation Divided<br>
+>Peace as One
 <br>
 
 Note blocks music (Minecraft):<br>
@@ -61,4 +62,5 @@ Music In Order:
 >Icicle Wastes<br>
 >White Palace<br>
 >Black Palace<br>
->Nation Divided
+>Nation Divided<br>
+>Peace as One
