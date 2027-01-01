@@ -14,7 +14,9 @@ Music for games:<br>
 >Grounds of Goats<br>
 >Blazing Sands<br>
 >Icicle Wastes<br>
->White Palace
+>White Palace<br>
+>Black Palace<br>
+>Nation Divided
 <br>
 
 Note blocks music (Minecraft):<br>
@@ -57,4 +59,6 @@ Music In Order:
 >Into the Breach<br>
 >Blazing Sands<br>
 >Icicle Wastes<br>
->White Palace
+>White Palace<br>
+>Black Palace<br>
+>Nation Divided
